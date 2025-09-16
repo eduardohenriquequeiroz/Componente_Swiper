@@ -28,7 +28,7 @@ export const Testemunhos = [
     name: "Ana Souza",
     since: "Cliente desde 2022",
     rating: 5,
-    text: "A qualidade do produto superou todas as minhas expectativas. Entrega rápida e um cuidado impecável com a embalagem. Virei cliente fiel!",
+    text: "A qualidade da viagem superou todas as minhas expectativas. Virei cliente fiel!",
     avatar: "https://randomuser.me/api/portraits/women/68.jpg"
   },
   {
@@ -44,7 +44,7 @@ export const Testemunhos = [
     name: "Juliana Costa",
     since: "Cliente desde 2023",
     rating: 4,
-    text: "Processo de compra muito simples e intuitivo pelo site. O produto é bom e cumpre o que promete. Recomendo a loja.",
+    text: "Processo de compra muito simples e intuitivo pelo site. A viagem é top e cumpre o que promete. Recomendo o site.",
     avatar: "https://randomuser.me/api/portraits/women/31.jpg"
   }
 ];

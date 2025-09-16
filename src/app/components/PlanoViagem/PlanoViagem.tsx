@@ -20,7 +20,7 @@ export default function PlanoViagem() {
       <div className="planner-content">
         <h1 className="planner-title">Planejamos tudo para você</h1>
         <p className="planner-subtitle">
-           Planejamos tudo para você aproveitar as melhores casas da ilha com conforto e exclusividade
+           Planejamos tudo para você aproveitar as melhores partidas de futebol com conforto e exclusividade
         </p>
 
         <div className="steps-list">

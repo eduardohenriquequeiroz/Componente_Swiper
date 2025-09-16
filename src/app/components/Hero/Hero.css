@@ -5,7 +5,7 @@
     align-items: center;
     gap: 30px;
     background-size: 100% 100%;
-    min-height: 100dvh;
+    min-height: 140dvh;
     padding: 50px;
     background: linear-gradient(rgba(94, 100, 208, 0.542), rgba(81, 125, 142, 0.5)),
     /* máscara azul */
@@ -15,7 +15,6 @@
     background-blend-mode: multiply;
     /* ou overlay, soft-light etc. */
 }
-
 
 .section-hero h1 {
     font-size: clamp(2.5rem, 5vw, 4rem);
